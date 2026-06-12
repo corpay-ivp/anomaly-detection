@@ -1,0 +1,6 @@
+pandas
+openai
+langgraph
+mcp
+fastapi
+uvicorn
